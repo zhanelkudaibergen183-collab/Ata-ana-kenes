@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ата-анаға кеңес</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">♡ Ата-анаға кеңес</div>
+    <nav>
+        <a href="#home">Басты бет</a>
+        <a href="#about">Біз туралы</a>
+        <a href="#advice">Кеңестер</a>
+        <a href="#materials">Материалдар</a>
+        <a href="#contact">Байланыс</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="small-title">ӘЛЕУМЕТТІК-ПЕДАГОГИКАЛЫҚ ҚОЛДАУ</p>
+        <h1>Бала тәрбиесі –<br>ортақ жауапкершілік!</h1>
+        <p>Балаңыздың бақытты болашағы үшін пайдалы кеңестер,
+        педагогикалық қолдау және отбасылық құндылықтар.</p>
+        <a href="#advice" class="main-btn">Кеңестерді қарау →</a>
+    </div>
+</section>
+
+<section class="about section" id="about">
+    <p class="section-label">БІЗДІҢ МАҚСАТЫМЫЗ</p>
+    <h2>Ата-анаға арналған сенімді көмекші</h2>
+    <p class="description">
+        Бұл веб-сайт ата-аналардың педагогикалық және психологиялық
+        сауаттылығын арттыруға, бала тәрбиесінде кездесетін
+        мәселелерді шешуге және отбасындағы жағымды қарым-қатынасты
+        қалыптастыруға бағытталған.
+    </p>
+</section>
+
+<section class="advice section" id="advice">
+    <p class="section-label">ПАЙДАЛЫ АҚПАРАТ</p>
+    <h2>Ата-аналарға арналған кеңестер</h2>
+
+    <div class="search-box">
+        <input type="text" id="searchInput"
+        placeholder="Қажетті кеңесті іздеңіз...">
+    </div>
+
+    <div class="cards" id="adviceCards">
+
+        <div class="card">
+            <div class="card-icon">👨‍👩‍👧</div>
+            <h3>Бала тәрбиесі</h3>
+            <p>Баламен дұрыс қарым-қатынас орнату,
+            тәрбие берудің тиімді жолдары.</p>
+            <button onclick="showAdvice(0)">Толығырақ →</button>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">🧠</div>
+            <h3>Психологиялық қолдау</h3>
+            <p>Баланың эмоциялық жағдайын түсіну,
+            сенімді қарым-қатынас қалыптастыру.</p>
+            <button onclick="showAdvice(1)">Толығырақ →</button>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">🏫</div>
+            <h3>Әлеуметтік-педагогикалық қолдау</h3>
+            <p>Мектеп пен ата-ана арасындағы
+            байланысты нығайту.</p>
+            <button onclick="showAdvice(2)">Толығырақ →</button>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">❤️</div>
+            <h3>Отбасылық құндылықтар</h3>
+            <p>Отбасындағы сыйластық, мейірімділік
+            және өзара түсіністік.</p>
+            <button onclick="showAdvice(3)">Толығырақ →</button>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">💻</div>
+            <h3>Цифрлық қауіпсіздік</h3>
+            <p>Баланың интернеттегі қауіпсіздігін
+            қамтамасыз ету жолдары.</p>
+            <button onclick="showAdvice(4)">Толығырақ →</button>
+        </div>
+
+        <div class="card">
+            <div class="card-icon">📚</div>
+            <h3>Оқу мен мотивация</h3>
+            <p>Баланың білімге қызығушылығын
+            арттыруға арналған кеңестер.</p>
+            <button onclick="showAdvice(5)">Толығырақ →</button>
+        </div>
+
+    </div>
+</section>
+
+<section class="materials section" id="materials">
+    <p class="section-label">АТА-АНАЛАРҒА АРНАЛҒАН</p>
+    <h2>Пайдалы материалдар</h2>
+    <div class="material-list">
+        <div>📌 Бала тәрбиесіндегі ата-ананың рөлі</div>
+        <div>📌 Жасөспіріммен тиімді қарым-қатынас</div>
+        <div>📌 Буллингтің алдын алу жолдары</div>
+        <div>📌 Баланың интернет қауіпсіздігі</div>
+        <div>📌 Отбасындағы жағымды психологиялық ахуал</div>
+    </div>
+</section>
+
+<section class="contact section" id="contact">
+    <p class="section-label">БІЗБЕН БАЙЛАНЫС</p>
+    <h2>Сұрағыңыз бар ма?</h2>
+    <p>Өзіңізді қызықтырған сұрақты қалдырыңыз.</p>
+
+    <form id="contactForm">
+        <input type="text" placeholder="Атыңыз" required>
+        <input type="email" placeholder="Электрондық пошта" required>
+        <textarea placeholder="Сұрағыңызды жазыңыз..." required></textarea>
+        <button type="submit">Жіберу</button>
+    </form>
+    <p id="formMessage"></p>
+</section>
+
+<footer>
+    <h3>♡ Ата-анаға кеңес</h3>
+    <p>Бала тәрбиесі – болашаққа салынған инвестиция.</p>
+    <p>© 2026. Барлық құқықтар қорғалған.</p>
+</footer>
+
+<div id="adviceModal" class="modal">
+    <div class="modal-content">
+        <button class="close" onclick="closeAdvice()">✕</button>
+        <h2 id="modalTitle"></h2>
+        <p id="modalText"></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
